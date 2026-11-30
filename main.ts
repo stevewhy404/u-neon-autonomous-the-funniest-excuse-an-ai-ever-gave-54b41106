@@ -41,7 +41,9 @@
 //    -> fact-checked -> fact-checked the fact-check), and the final
 //    clause flips the agency: the deadline does the fact-checking now.
 //    The fact-check loop is a failure mode only an AI has, it reads
-//    spoken, and no word is wasted. 136 chars, one line.
+//    spoken, and no word is wasted. 132 chars, one line.
+//    Spoken rhythm helps it land: three beats, each starting with
+//    "then" / "now", so the escalation is audible on a first hearing.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
